@@ -1,0 +1,93 @@
+body {
+  font-family: "Open Sans", sans-serif;
+  background-color: #ffeaac;
+  margin: 0;
+  padding: 0;
+}
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  background-color: #ffffff;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 999;
+  margin: 2vh;
+  border-radius: 2vh;
+  background-color: salmon;
+}
+.logo {
+  width: 8vh;
+}
+.btn {
+  background-color: rgba(255, 255, 255, 0.566);
+  padding: 1.5vh;
+  border-radius: 30vh;
+  font-weight: bold;
+  padding-left: 5vh;
+  padding-right: 5vh;
+  margin: 1vh;
+}
+.mid a {
+  text-decoration: none;
+  color: black;
+}
+.right {
+  text-align: center;
+  display: flex;
+  flex-direction: row;
+}
+
+.btn-regis {
+  text-decoration: none;
+  color: black;
+  font-weight: bold;
+}
+
+.master {
+  margin: 2vh;
+  margin-top: 10vh;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+}
+.desc {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  margin: 2vh;
+  align-items: center;
+  gap: 10vh;
+}
+.desc-left {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  margin: 2vh;
+  padding-left: 30vh;
+}
+.desc-right {
+  padding-right: 30vh;
+}
+
+.banner1 {
+  width: 40vh;
+  height: 66vh;
+  background-image: url(lomba_web_cloning.png);
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+.banner1 .btn-learn {
+  background-color: blue;
+  color: white;
+  text-decoration: none;
+  padding: 1.5vh;
+  border-radius: 30vh;
+}

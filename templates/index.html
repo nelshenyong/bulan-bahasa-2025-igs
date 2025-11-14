@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="{{ url_for('static', filename='style.css') }}"
+    />
+    <link
+      href="https://cdn.boxicons.com/3.0.3/fonts/basic/boxicons.min.css"
+      rel="stylesheet"
+    />
+
+    <title>CP | Bulan Bahasa IGS</title>
+  </head>
+  <body>
+    <nav>
+      <img
+        class="logo"
+        src="{{ url_for('static', filename='logo_ardraxis.png') }}"
+        alt=""
+      />
+      <div class="mid btn">
+        <a href="/">Home</a>
+        <a href="/">About</a>
+        <a href="/">Contact</a>
+      </div>
+      <div class="right">
+        <a class="btn-regis btn" href="/">Register </a>
+      </div>
+    </nav>
+
+    <section class="master">
+      <div class="desc">
+        <div class="desc-left">
+          <div class="banner1"></div>
+        </div>
+        <div class="desc-right">
+          <h1>This is Meloria</h1>
+          <p>
+            Lorem ipsum dolor sit amet consectetur, adipisicing elit. Ducimus
+            vitae voluptatibus quas debitis enim consequatur fugiat saepe
+            impedit sed nisi!
+          </p>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit.
+            Reprehenderit, sint?
+          </p>
+          <a class="btn-learn" href=""
+            ><i class="bxrds bx-play"></i> Learn about Meloria</a
+          >
+        </div>
+      </div>
+    </section>
+
+    <section class="about">
+      <div class="title">
+        <h1>About</h1>
+        <p>
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Natus,
+          voluptatem.
+        </p>
+      </div>
+    </section>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+  </body>
+</html>
